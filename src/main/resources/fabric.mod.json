@@ -1,25 +1,21 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "snakemod",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Snake Mod",
+	"description": "All-in-one utility mod with custom GUI menu.",
 	"authors": [
-		"Me!"
+		"Vaibhav"
 	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
 	"license": "CC0-1.0",
 	"icon": "assets/modid/icon.png",
-	"environment": "*",
+	"environment": "client",
 	"entrypoints": {
 		"main": [
 			"com.example.ExampleMod"
 		],
 		"client": [
-			"com.example.client.ExampleModClient"
+			"com.example.client.SnakeModClient"
 		]
 	},
 	"mixins": [
